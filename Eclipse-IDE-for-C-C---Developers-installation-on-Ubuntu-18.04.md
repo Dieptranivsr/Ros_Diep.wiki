@@ -45,3 +45,7 @@ Categories = Application;
 Creating Eclipse IDE desktop launcher
 ![image](https://user-images.githubusercontent.com/69444682/124953597-80005900-e03f-11eb-9be3-e288b4f2e7b3.png)
 Once the Eclipse IDE desktop launcher is ready you can start the the Eclipse IDE by searching the top left Activities menu.
+- STEP 5 : ![image](https://user-images.githubusercontent.com/69444682/124953864-b6d66f00-e03f-11eb-83eb-051c9ec2f39d.png)
+Once you start the Eclipse IDE for C/C++ Developers application select your work space.
+![image](https://user-images.githubusercontent.com/69444682/124953876-b9d15f80-e03f-11eb-84b2-a85332832053.png)
+Navigate to File-->New-->C/C++ Project to create a new C/C++ project.
