@@ -6,9 +6,39 @@ $ sudo apt install default-jre
 ![image](https://user-images.githubusercontent.com/69444682/124952211-39f6c580-e03e-11eb-8a9a-9890c2183789.png)
 Furthermore, confirm that your system has G++ the C++ compilers installed.
 - STEP 2 : Navigate to the official Eclipse website and download the 64-bit Eclipse IDE for C/C++ Developers package.
+![image](https://user-images.githubusercontent.com/69444682/124952257-4844e180-e03e-11eb-83ce-1d6bcafaea63.png)
 - STEP 3 : Extract the Eclipse package downloaded in the previous step. Here we assume that the package has been downloaded into the Downloads directory.
 
 Extract the package into the /opt directory:
 ```
 $ sudo tar xf eclipse-cpp-2021-06-R-linux-gtk-x86_64.tar.gz -C /opt
 ```
+Once the package has been extracted create a symbolic link to the /opt/eclipse/eclipse executable binary:
+```
+$ sudo ln -s /opt/eclipse/eclipse /usr/local/bin/
+```
+![image](https://user-images.githubusercontent.com/69444682/124952634-9ce85c80-e03e-11eb-8004-8c32a14e618d.png)
+Extract Eclipse IDE package and link to executable binary.
+From now on you should be able to start the Eclipse IDE simply by execution of the bellow command:
+```
+$ eclipse
+```
+![image](https://user-images.githubusercontent.com/69444682/124952772-b8536780-e03e-11eb-9537-b1258d211e66.png)
+Start Eclipse IDE for C/C++ Developers from command line
+- STEP 4 :
+(optional) Create Eclipse IDE for C/C++ Developers desktop launcher. As an administrator create a new file called /usr/share/applications/eclipse.desktop using any text editor eg. nano:
+```
+$ sudo nano /usr/share/applications/eclipse.desktop
+```
+and insert the following code:
+```txt
+[Desktop Entry]
+Version = 2021‑06
+Type = Application
+Terminal = false
+Name = Eclipse C/C++
+Exec = /usr/local/bin/eclipse
+Icon = /opt/eclipse/icon.xpm
+Categories = Application;
+```
+
