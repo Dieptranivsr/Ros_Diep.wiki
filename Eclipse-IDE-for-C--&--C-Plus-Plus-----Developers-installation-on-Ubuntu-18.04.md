@@ -5,7 +5,7 @@ $ sudo apt install default-jre
 ```
 ![image](https://user-images.githubusercontent.com/69444682/124952211-39f6c580-e03e-11eb-8a9a-9890c2183789.png)
 Furthermore, confirm that your system has G++ the C++ compilers installed.
-- STEP 2 : Navigate to the official Eclipse website and download the 64-bit Eclipse IDE for C/C++ Developers package.
+- STEP 2 : Navigate to the official [Eclipse website](https://www.eclipse.org/downloads/packages/) and download the 64-bit Eclipse IDE for C/C++ Developers package.
 ![image](https://user-images.githubusercontent.com/69444682/124952257-4844e180-e03e-11eb-83ce-1d6bcafaea63.png)
 - STEP 3 : Extract the Eclipse package downloaded in the previous step. Here we assume that the package has been downloaded into the Downloads directory.
 
